@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serenity • Direction-Driven Investment Intelligence | IRR • ROI • Cash-on-Cash</title>
+<meta name="description" content="Complete real estate investment intelligence with IRR, ROI, Cash-on-Cash calculators. Direction-driven analysis from Ajmeri Gate. Shaking silence opportunities, strategic recommendations, and investor persona matching.">
+<meta name="keywords" content="Jaipur real estate, IRR calculator, ROI calculator, cash-on-cash return, direction-driven investment, shaking silence, Ajmeri Gate, property investment">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Georgia',serif;background:#0a0a0a;color:#fff;overflow-x:hidden;line-height:1.6}
+
+.hero{position:relative;min-height:100vh;background:linear-gradient(180deg,#1a2a4a 0%,#4a6fa5 30%,#c9a961 70%,#d4af37 100%);overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.clouds{position:absolute;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(ellipse 200px 80px at 20% 30%,rgba(255,255,255,0.3),transparent),radial-gradient(ellipse 300px 100px at 60% 20%,rgba(255,255,255,0.25),transparent);animation:cloudMove 60s linear infinite}
+@keyframes cloudMove{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+.sun{position:absolute;top:12%;left:50%;transform:translateX(-50%);width:160px;height:160px;background:radial-gradient(circle,#fff8dc 0%,#ffd700 40%,#d4af37 70%,transparent 100%);border-radius:50%;box-shadow:0 0 100px rgba(255,215,0,0.6);animation:sunGlow 4s ease-in-out infinite}
+@keyframes sunGlow{0%,100%{box-shadow:0 0 100px rgba(255,215,0,0.6)}50%{box-shadow:0 0 150px rgba(255,215,0,0.8)}}
+.hero-content{position:relative;z-index:10;text-align:center;padding:0 20px;animation:heroFade 2s ease-out}
+@keyframes heroFade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero-brand{font-size:13px;letter-spacing:10px;color:#d4af37;text-transform:uppercase;margin-bottom:20px;font-weight:300}
+.hero-title{font-size:clamp(40px,7vw,90px);font-weight:200;letter-spacing:3px;line-height:1.1;margin-bottom:25px;background:linear-gradient(180deg,#fff 0%,#f4e5b0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-subtitle{font-size:clamp(15px,2vw,20px);font-style:italic;letter-spacing:2px;opacity:0.95;max-width:850px;margin:0 auto 40px;line-height:1.7}
+.hero-badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.hero-badge{padding:10px 20px;background:rgba(0,0,0,0.3);border:1px solid rgba(212,175,55,0.5);border-radius:25px;font-size:11px;letter-spacing:2px;color:#f4e5b0;backdrop-filter:blur(10px)}
+.scroll-indicator{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;letter-spacing:4px;text-transform:uppercase;animation:bounce 2s ease-in-out infinite;z-index:10}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(10px)}}
+
+.main-nav{position:sticky;top:0;z-index:100;background:rgba(10,10,10,0.95);backdrop-filter:blur(20px);padding:15px 40px;border-bottom:1px solid rgba(212,175,55,0.2)}
+.nav-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.nav-tabs::-webkit-scrollbar{display:none}
+.nav-tab{padding:10px 18px;background:transparent;color:#f4e5b0;border-radius:25px;cursor:pointer;transition:all 0.3s;font-size:0.82rem;font-weight:500;border:1px solid rgba(212,175,55,0.2);white-space:nowrap;font-family:inherit}
+.nav-tab:hover{background:rgba(212,175,55,0.1);border-color:#d4af37}
+.nav-tab.active{background:#d4af37;color:#0a0a0a;font-weight:600}
+
+.section{padding:100px 40px;position:relative}
+.section-header{text-align:center;margin-bottom:60px}
+.section-label{font-size:12px;letter-spacing:8px;color:#d4af37;text-transform:uppercase;margin-bottom:15px}
+.section-title{font-size:clamp(32px,4vw,54px);font-weight:200;letter-spacing:2px;background:linear-gradient(180deg,#fff 0%,#d4af37 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:20px}
+.section-subtitle{font-size:16px;font-style:italic;opacity:0.7;max-width:750px;margin:0 auto;line-height:1.7}
+
+.tab-content{display:none;animation:fadeIn 0.5s}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+.direction-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;max-width:1400px;margin:0 auto}
+.direction-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:30px;transition:all 0.4s;position:relative;overflow:hidden}
+.direction-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#d4af37,#f4e5b0)}
+.direction-card:hover{border-color:#d4af37;transform:translateY(-5px);box-shadow:0 15px 40px rgba(212,175,55,0.15)}
+.direction-icon{font-size:42px;margin-bottom:15px}
+.direction-title{font-size:22px;font-weight:300;color:#d4af37;margin-bottom:10px;letter-spacing:1px}
+.direction-corridor{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#f4e5b0;opacity:0.7;margin-bottom:15px}
+.direction-desc{font-size:13px;line-height:1.7;opacity:0.85;margin-bottom:15px;font-style:italic}
+.direction-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:15px;border-top:1px solid rgba(212,175,55,0.15)}
+.direction-metric{text-align:center}
+.direction-metric-value{font-size:18px;font-weight:300;color:#d4af37;margin-bottom:3px}
+.direction-metric-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;opacity:0.6}
+
+.silence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;max-width:1400px;margin:0 auto}
+.silence-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:28px;transition:all 0.4s;position:relative}
+.silence-card:hover{border-color:#d4af37;transform:translateY(-5px)}
+.silence-card.shaking{border-left:4px solid #28a745}
+.silence-card.non-shaking{border-left:4px solid #4facfe}
+.silence-card.capped{border-left:4px solid #ffc107}
+.silence-card.unrecognized{border-left:4px solid #dc3545}
+.silence-icon{font-size:38px;margin-bottom:12px}
+.silence-title{font-size:20px;font-weight:300;color:#d4af37;margin-bottom:10px;letter-spacing:1px}
+.silence-type{font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;border-radius:12px;display:inline-block;margin-bottom:15px}
+.silence-type.shaking{background:rgba(40,167,69,0.15);color:#28a745;border:1px solid rgba(40,167,69,0.3)}
+.silence-type.non-shaking{background:rgba(79,172,254,0.15);color:#4facfe;border:1px solid rgba(79,172,254,0.3)}
+.silence-type.capped{background:rgba(255,193,7,0.15);color:#ffc107;border:1px solid rgba(255,193,7,0.3)}
+.silence-type.unrecognized{background:rgba(220,53,69,0.15);color:#dc3545;border:1px solid rgba(220,53,69,0.3)}
+.silence-desc{font-size:13px;line-height:1.7;opacity:0.85;margin-bottom:15px;font-style:italic}
+.silence-action{padding:12px;background:rgba(0,0,0,0.3);border-radius:8px;font-size:12px;line-height:1.6}
+.silence-action strong{color:#d4af37}
+
+.suggestion-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;max-width:1400px;margin:0 auto}
+@media(max-width:900px){.suggestion-grid{grid-template-columns:1fr}}
+.suggestion-panel{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:30px}
+.suggestion-panel.do{border-left:4px solid #28a745}
+.suggestion-panel.dont{border-left:4px solid #dc3545}
+.suggestion-panel h3{font-size:20px;font-weight:300;color:#d4af37;margin-bottom:20px;letter-spacing:1px;display:flex;align-items:center;gap:10px}
+.suggestion-list{list-style:none}
+.suggestion-list li{padding:12px 0;border-bottom:1px solid rgba(212,175,55,0.1);font-size:13px;line-height:1.6;display:flex;gap:10px;align-items:flex-start}
+.suggestion-list li:last-child{border-bottom:none}
+.suggestion-list.do li::before{content:'✓';color:#28a745;font-weight:bold;font-size:16px;min-width:20px}
+.suggestion-list.dont li::before{content:'✗';color:#dc3545;font-weight:bold;font-size:16px;min-width:20px}
+
+.calc-container{max-width:1200px;margin:0 auto}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:25px}
+.calc-box{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:30px}
+.calc-box h3{color:#d4af37;font-size:18px;font-weight:300;letter-spacing:2px;margin-bottom:20px;text-transform:uppercase;text-align:center}
+.calc-input{margin-bottom:15px}
+.calc-input label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d4af37;margin-bottom:6px;font-weight:600}
+.calc-input input,.calc-input select{width:100%;padding:12px 16px;background:rgba(0,0,0,0.4);border:1px solid rgba(212,175,55,0.2);border-radius:8px;color:#fff;font-size:14px;font-family:inherit;transition:all 0.3s}
+.calc-input input:focus,.calc-input select:focus{outline:none;border-color:#d4af37;background:rgba(0,0,0,0.6)}
+.calc-input select option{background:#1a1a1a}
+.calc-btn{width:100%;padding:14px;background:linear-gradient(135deg,#d4af37,#b8941f);color:#0a0a0a;border:none;border-radius:8px;font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:600;cursor:pointer;transition:all 0.3s;font-family:inherit;margin-top:10px}
+.calc-btn:hover{background:linear-gradient(135deg,#f4e5b0,#d4af37);transform:translateY(-2px);box-shadow:0 10px 30px rgba(212,175,55,0.3)}
+.calc-result{margin-top:20px;padding:20px;background:rgba(212,175,55,0.05);border:1px solid rgba(212,175,55,0.2);border-radius:12px}
+.calc-result-title{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d4af37;margin-bottom:10px;font-weight:600}
+.calc-result-value{font-size:32px;font-weight:200;color:#d4af37;letter-spacing:2px;margin-bottom:5px}
+.calc-result-detail{font-size:12px;opacity:0.8;margin:4px 0}
+.calc-result-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}
+
+.persona-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;max-width:1400px;margin:0 auto}
+.persona-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:28px;transition:all 0.4s}
+.persona-card:hover{border-color:#d4af37;transform:translateY(-5px)}
+.persona-icon{font-size:42px;margin-bottom:15px}
+.persona-title{font-size:20px;font-weight:300;color:#d4af37;margin-bottom:10px;letter-spacing:1px}
+.persona-profile{font-size:12px;opacity:0.7;margin-bottom:15px;font-style:italic}
+.persona-match{padding:15px;background:rgba(212,175,55,0.05);border:1px solid rgba(212,175,55,0.2);border-radius:10px;margin-bottom:15px}
+.persona-match-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d4af37;margin-bottom:8px;font-weight:600}
+.persona-match-value{font-size:14px;line-height:1.6}
+.persona-objectives{list-style:none}
+.persona-objectives li{padding:6px 0;font-size:12px;border-bottom:1px solid rgba(212,175,55,0.1);display:flex;gap:8px;align-items:center}
+.persona-objectives li:last-child{border-bottom:none}
+.persona-objectives li::before{content:'◆';color:#d4af37;font-size:8px}
+
+.data-table-container{max-width:1400px;margin:0 auto;overflow-x:auto}
+.data-table{width:100%;border-collapse:collapse;background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;overflow:hidden}
+.data-table th{background:rgba(212,175,55,0.1);padding:15px;text-align:left;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d4af37;font-weight:600;border-bottom:1px solid rgba(212,175,55,0.2)}
+.data-table td{padding:12px 15px;border-bottom:1px solid rgba(212,175,55,0.1);font-size:12px;line-height:1.5}
+.data-table tr:hover{background:rgba(212,175,55,0.03)}
+.data-table .highlight{background:rgba(40,167,69,0.05);color:#28a745;font-weight:600}
+
+.toast-container{position:fixed;top:20px;right:20px;z-index:9999;display:flex;flex-direction:column;gap:10px}
+.toast{background:#1a1a1a;padding:15px 20px;border-radius:10px;border-left:4px solid #d4af37;box-shadow:0 10px 40px rgba(0,0,0,0.5);min-width:300px;max-width:400px;animation:slideIn 0.4s ease-out;display:flex;align-items:center;gap:12px;color:#fff}
+.toast.success{border-left-color:#28a745}
+.toast.info{border-left-color:#4facfe}
+.toast-icon{font-size:24px}
+.toast-content{flex:1}
+.toast-title{color:#d4af37;font-weight:600;font-size:14px;margin-bottom:3px;letter-spacing:1px}
+.toast-message{color:#f4e5b0;font-size:12px;opacity:0.9}
+.toast-close{background:none;border:none;color:#fff;cursor:pointer;font-size:18px;opacity:0.6}
+@keyframes slideIn{from{transform:translateX(400px);opacity:0}to{transform:translateX(0);opacity:1}}
+
+footer{padding:60px 40px 40px;background:#000;text-align:center;border-top:1px solid rgba(212,175,55,0.2)}
+.footer-brand{font-size:14px;letter-spacing:8px;color:#d4af37;text-transform:uppercase;margin-bottom:15px}
+.footer-tagline{font-size:14px;font-style:italic;opacity:0.6;margin-bottom:30px;letter-spacing:1px}
+.footer-social{display:flex;justify-content:center;gap:15px;margin-bottom:30px}
+.social-btn{width:45px;height:45px;border-radius:50%;border:1px solid rgba(212,175,55,0.3);display:flex;align-items:center;justify-content:center;font-size:18px;text-decoration:none;transition:all 0.3s;color:#d4af37}
+.social-btn:hover{background:#d4af37;color:#0a0a0a;transform:translateY(-3px)}
+.footer-copy{font-size:11px;letter-spacing:2px;opacity:0.4;text-transform:uppercase}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:768px){
+  .section{padding:60px 20px}
+  .main-nav{padding:12px 20px}
+  .calc-grid{grid-template-columns:1fr}
+  .direction-grid,.silence-grid,.persona-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<section class="hero">
+  <div class="clouds"></div>
+  <div class="sun"></div>
+  <div class="hero-content">
+    <div class="hero-brand">Serenity • Investment Intelligence</div>
+    <h1 class="hero-title">Direction-Driven<br>Wealth Mapping</h1>
+    <p class="hero-subtitle">From Ajmeri Gate to the 1000km horizon — every road width, every distance, every opportunity mapped with IRR, ROI, and Cash-on-Cash precision. Shaking silence detected. Strategic clarity achieved.</p>
+    <div class="hero-badges">
+      <div class="hero-badge">🧭 8 Directions Mapped</div>
+      <div class="hero-badge">📊 IRR • ROI • Cash-on-Cash</div>
+      <div class="hero-badge">🕳️ Shaking Silence Detected</div>
+      <div class="hero-badge">⚖️ Do's & Don'ts Clear</div>
+    </div>
+  </div>
+  <div class="scroll-indicator">Begin Intelligence Journey ↓</div>
+</section>
+
+<nav class="main-nav">
+  <div class="nav-tabs">
+    <button class="nav-tab active" data-tab="directions">🧭 Direction Analysis</button>
+    <button class="nav-tab" data-tab="silence">🕳️ Silence Zones</button>
+    <button class="nav-tab" data-tab="suggestions">⚖️ Do's & Don'ts</button>
+    <button class="nav-tab" data-tab="calculators">📊 Financial Calculators</button>
+    <button class="nav-tab" data-tab="personas">👥 Investor Personas</button>
+    <button class="nav-tab" data-tab="data">📋 Complete Data</button>
+  </div>
+</nav>
+
+<!-- DIRECTION ANALYSIS -->
+<div id="tab-directions" class="tab-content active">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Ajmeri Gate as Zero Point</div>
+      <h2 class="section-title">8-Direction Corridor Analysis</h2>
+      <p class="section-subtitle">Every road width, every distance tier, every opportunity zone — mapped from the center of Jaipur outward to the 1000km macro-corridor.</p>
+    </div>
+
+    <div class="direction-grid">
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">North-West: Ajmer Road</div>
+        <div class="direction-corridor">NH-48 • 0-150 km • 300ft to 100ft</div>
+        <div class="direction-desc">The commercial spine of Jaipur. From Mansarovar's high-yield booths to Mahindra World City's industrial plots. DMIC spill-over creating 300% warehousing demand spike by Year 4.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">8-10%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">18-25%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹12K-45K</div><div class="direction-metric-label">Rate Range /sqft</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">High</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">South: Tonk Road</div>
+        <div class="direction-corridor">NH-52 • 0-40 km • 300ft to 160ft</div>
+        <div class="direction-desc">Airport expansion + textile park = premium residential demand. Sanganer to Bassi corridor seeing villa development. Cold storage warehouses emerging as new livelihood source.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">6-8%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">20-28%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹4.5K-35L</div><div class="direction-metric-label">Rate Range</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">Medium</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">East: Delhi/Agra Road</div>
+        <div class="direction-corridor">NH-21 • 0-150 km • 250ft to 100ft</div>
+        <div class="direction-desc">Jagatpura IT hub to Dausa highway commercial. Group housing societies thriving. EV charging franchises and logistics parks emerging on 160ft roads. Golden Quadrilateral macro-zone benefit.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">5-7%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">22-30%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹8K-45K</div><div class="direction-metric-label">Rate Range /sqyd</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">High</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">North: Sikar Road</div>
+        <div class="direction-corridor">NH-52 • 0-150 km • 160ft to 80ft</div>
+        <div class="direction-desc">The "Kota of North Rajasthan" — education-driven real estate. Murlipura to Sikar corridor seeing massive university campus development. Student housing and coaching hubs are recession-proof.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">7-9%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">18-25%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹8K-25K</div><div class="direction-metric-label">Rate Range /sqyd</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">Medium</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">Inner City Radials</div>
+        <div class="direction-corridor">0-15 km • 100ft to 40ft</div>
+        <div class="direction-desc">C-Scheme, Vaishali, Malviya Nagar — saturated but highly liquid. Best for steady 7-9% rental yield with low capital appreciation. 40ft roads being silently rezoned for commercial use.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">7-9%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">10-15%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹12K-25K</div><div class="direction-metric-label">Rate Range /sqft</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">Very High</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+
+      <div class="direction-card reveal">
+        <div class="direction-icon">🧭</div>
+        <div class="direction-title">Macro Corridor (300-1000 km)</div>
+        <div class="direction-corridor">DMIC Zone • 60-150 km • 100ft to 40ft</div>
+        <div class="direction-desc">Behror, Kishangarh, Bharatpur — part of the Delhi-Mumbai Industrial Corridor. 40ft roads will become commercial service strips. High growth potential but illiquid. 5-7 year holding required.</div>
+        <div class="direction-metrics">
+          <div class="direction-metric"><div class="direction-metric-value">4-6%</div><div class="direction-metric-label">Rental Yield</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">25-40%</div><div class="direction-metric-label">CAGR (3-5 Yr)</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">₹5K-18K</div><div class="direction-metric-label">Rate Range /sqyd</div></div>
+          <div class="direction-metric"><div class="direction-metric-value">Low</div><div class="direction-metric-label">Liquidity</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SILENCE ZONES -->
+<div id="tab-silence" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Market Signal Classification</div>
+      <h2 class="section-title">The Four Silences</h2>
+      <p class="section-subtitle">Not all quiet markets are equal. Learn to distinguish between opportunity, stability, ceiling, and chaos.</p>
+    </div>
+
+    <div class="silence-grid">
+      <div class="silence-card shaking reveal">
+        <div class="silence-icon">🌊</div>
+        <div class="silence-title">Shaking Silence</div>
+        <div class="silence-type shaking">Hidden Opportunity</div>
+        <div class="silence-desc">Markets that appear quiet but are undergoing massive silent transformation. Land aggregation, road upgrades, institutional interest — all happening below the radar.</div>
+        <div class="silence-action">
+          <strong>Examples:</strong> Phulera 100ft roads (upgrading to 160ft), Shahpura farmhouses (DMIC spill-over), Dausa highway commercial (EV charging franchises)<br><br>
+          <strong>Action:</strong> Buy now. Hold 3-5 years. Expect 300-600% appreciation. This is where legacy wealth is built.
+        </div>
+      </div>
+
+      <div class="silence-card non-shaking reveal">
+        <div class="silence-icon">🏔️</div>
+        <div class="silence-title">Non-Shaking Silence</div>
+        <div class="silence-type non-shaking">Stable & Predictable</div>
+        <div class="silence-desc">Markets that are mature, liquid, and predictable. No surprises, no massive upside, but steady rental income and capital preservation. The "boring but beautiful" zones.</div>
+        <div class="silence-action">
+          <strong>Examples:</strong> Vaishali Nagar commercial booths, Mansarovar resale flats, C-Scheme premium retail<br><br>
+          <strong>Action:</strong> Buy for rental yield (7-9%). Ideal for retirement corpus, HNIs seeking steady cash flow. Low risk, moderate returns.
+        </div>
+      </div>
+
+      <div class="silence-card capped reveal">
+        <div class="silence-icon">🔒</div>
+        <div class="silence-title">Capped Silence</div>
+        <div class="silence-type capped">Growth Ceiling</div>
+        <div class="silence-desc">Markets that have reached their natural ceiling due to saturation, regulatory constraints, or infrastructure limitations. Further appreciation is minimal or non-existent.</div>
+        <div class="silence-action">
+          <strong>Examples:</strong> Old City walled areas, certain stretches of MI Road, over-developed corridors with no new infrastructure<br><br>
+          <strong>Action:</strong> Avoid fresh investment. If holding, consider exit and redeployment to shaking silence zones. Capital is trapped here.
+        </div>
+      </div>
+
+      <div class="silence-card unrecognized reveal">
+        <div class="silence-icon">⚡</div>
+        <div class="silence-title">Unrecognized Noise</div>
+        <div class="silence-type unrecognized">Disruptive & Unpredictable</div>
+        <div class="silence-desc">Markets experiencing sudden, unexpected shifts — policy changes, infrastructure announcements, or external shocks. High risk, high reward, but requires active management.</div>
+        <div class="silence-action">
+          <strong>Examples:</strong> Areas near announced but not yet approved metro lines, regions with pending RERA disputes, zones with environmental clearance issues<br><br>
+          <strong>Action:</strong> Only for experienced investors with 7+ year horizon. Conduct extreme due diligence. Can yield 400%+ returns or complete capital loss.
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SUGGESTIONS -->
+<div id="tab-suggestions" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Strategic Clarity</div>
+      <h2 class="section-title">Do's & Don'ts</h2>
+      <p class="section-subtitle">Clear recommendations and anti-recommendations based on 15+ years of Jaipur real estate intelligence.</p>
+    </div>
+
+    <div class="suggestion-grid">
+      <div class="suggestion-panel do reveal">
+        <h3>✅ Suggestions (Do This)</h3>
+        <ul class="suggestion-list do">
+          <li><strong>Buy on 100ft/60ft parallel roads</strong> adjacent to 300ft highways. You get 80% connectivity benefit at 40% price.</li>
+          <li><strong>Target shaking silence zones</strong> (Phulera, Shahpura, Dausa) for 3-5 year holds. This is where 300-600% appreciation happens.</li>
+          <li><strong>Prioritize rental yield</strong> in saturated markets (Vaishali, Mansarovar). 7-9% steady income beats speculative appreciation.</li>
+          <li><strong>Verify RERA + JDA NA conversion</strong> before any pre-launch investment beyond 20km ring. No exceptions.</li>
+          <li><strong>Use 80/20 reinvestment rule</strong> — 80% of profits back into next asset, 20% for lifestyle. Compounding is the only path to legacy.</li>
+          <li><strong>Diversify across road widths</strong> — 30% in 300ft (liquidity), 40% in 160ft/100ft (growth), 30% in 60ft/40ft (speculative).</li>
+          <li><strong>Match investor persona to zone</strong> — Yield hunters get commercial booths, legacy builders get agro-logistics land, middle-class get pre-launch group housing.</li>
+          <li><strong>Conduct "night light test"</strong> — Visit potential zones at 9 PM. Less than 20% occupancy = 3-5 year appreciation drought.</li>
+          <li><strong>Track local cement/steel prices</strong> — If rising for 3+ months, ground-level construction activity is surging. Buy before prices reflect it.</li>
+          <li><strong>Build bank branch manager relationships</strong> — They see loan sanction data 2-3 months before it hits public portals. That's your early warning system.</li>
+        </ul>
+      </div>
+
+      <div class="suggestion-panel dont reveal">
+        <h3>❌ Non-Suggestions (Don't Do This)</h3>
+        <ul class="suggestion-list dont">
+          <li><strong>Don't buy residential directly on 300ft roads</strong> — Noise, pollution, and JDA acquisition risk for service lanes make it unlivable.</li>
+          <li><strong>Don't invest in capped silence zones</strong> — Old City, saturated corridors with no new infrastructure. Capital gets trapped.</li>
+          <li><strong>Don't use short-term debt for macro corridor (150km+) investments</strong> — Liquidity is low. You need 5-7 year holding capacity.</li>
+          <li><strong>Don't ignore the 40ft road opportunity</strong> — These are being silently rezoned for commercial use. First movers win.</li>
+          <li><strong>Don't chase "pre-launch" beyond 20km without RERA</strong> — 80% of unregistered projects face delays or legal issues.</li>
+          <li><strong>Don't invest based on broker hype alone</strong> — Verify with ground-level data: registry volumes, bank sanctions, night occupancy.</li>
+          <li><strong>Don't overlook NA conversion for agricultural land</strong> — Without it, you can't build commercially. Check revenue department records.</li>
+          <li><strong>Don't concentrate in one corridor</strong> — If Ajmer Road faces slowdown, you need Tonk Road or Sikar Road as backup.</li>
+          <li><strong>Don't ignore liquidity in favor of appreciation</strong> — A 400% paper gain is worthless if you can't sell. Balance growth zones with liquid zones.</li>
+          <li><strong>Don't skip the "registry vs listing" gap analysis</strong> — Actual transaction values are 15-25% below asking prices. Base your offers on registry data, not portal listings.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CALCULATORS -->
+<div id="tab-calculators" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Financial Precision</div>
+      <h2 class="section-title">IRR • ROI • Cash-on-Cash</h2>
+      <p class="section-subtitle">Three critical metrics for real estate investment analysis. Calculate before you commit.</p>
+    </div>
+
+    <div class="calc-container">
+      <div class="calc-grid">
+        
+        <!-- IRR CALCULATOR -->
+        <div class="calc-box reveal">
+          <h3>📈 IRR Calculator</h3>
+          <div class="calc-input">
+            <label>Initial Investment (₹)</label>
+            <input type="number" id="irrInitial" value="5000000" placeholder="50,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Annual Cash Flows (₹, comma-separated)</label>
+            <input type="text" id="irrCashflows" value="200000,250000,300000,350000,8000000" placeholder="200000,250000,300000,350000,8000000">
+          </div>
+          <div class="calc-input">
+            <label>Holding Period (Years)</label>
+            <input type="number" id="irrYears" value="5" placeholder="5">
+          </div>
+          <button class="calc-btn" onclick="calculateIRR()">📈 Calculate IRR</button>
+          <div class="calc-result" id="irrResult" style="display:none">
+            <div class="calc-result-title">Internal Rate of Return</div>
+            <div class="calc-result-value" id="irrValue">0%</div>
+            <div class="calc-result-detail" id="irrInterpretation">-</div>
+            <div class="calc-result-grid">
+              <div>
+                <div class="calc-result-detail">Total Cash Inflow:</div>
+                <div class="calc-result-value" style="font-size:20px" id="irrInflow">₹0</div>
+              </div>
+              <div>
+                <div class="calc-result-detail">Net Profit:</div>
+                <div class="calc-result-value" style="font-size:20px" id="irrProfit">₹0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROI CALCULATOR -->
+        <div class="calc-box reveal">
+          <h3>💰 ROI Calculator</h3>
+          <div class="calc-input">
+            <label>Purchase Price (₹)</label>
+            <input type="number" id="roiPurchase" value="5000000" placeholder="50,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Sale Price (₹)</label>
+            <input type="number" id="roiSale" value="8000000" placeholder="80,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Additional Costs (₹)</label>
+            <input type="number" id="roiCosts" value="500000" placeholder="Stamp duty, registration, etc.">
+          </div>
+          <div class="calc-input">
+            <label>Holding Period (Years)</label>
+            <input type="number" id="roiYears" value="5" placeholder="5">
+          </div>
+          <button class="calc-btn" onclick="calculateROI()">💰 Calculate ROI</button>
+          <div class="calc-result" id="roiResult" style="display:none">
+            <div class="calc-result-title">Return on Investment</div>
+            <div class="calc-result-value" id="roiValue">0%</div>
+            <div class="calc-result-detail" id="roiInterpretation">-</div>
+            <div class="calc-result-grid">
+              <div>
+                <div class="calc-result-detail">Total Investment:</div>
+                <div class="calc-result-value" style="font-size:20px" id="roiTotalInvest">₹0</div>
+              </div>
+              <div>
+                <div class="calc-result-detail">Annualized ROI:</div>
+                <div class="calc-result-value" style="font-size:20px" id="roiAnnual">0%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CASH-ON-CASH CALCULATOR -->
+        <div class="calc-box reveal">
+          <h3>💵 Cash-on-Cash Return</h3>
+          <div class="calc-input">
+            <label>Property Price (₹)</label>
+            <input type="number" id="cocPrice" value="5000000" placeholder="50,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Down Payment (₹)</label>
+            <input type="number" id="cocDown" value="1000000" placeholder="10,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Annual Rental Income (₹)</label>
+            <input type="number" id="cocRental" value="300000" placeholder="3,00,000">
+          </div>
+          <div class="calc-input">
+            <label>Annual Expenses (₹)</label>
+            <input type="number" id="cocExpenses" value="50000" placeholder="Maintenance, tax, etc.">
+          </div>
+          <div class="calc-input">
+            <label>Annual Loan EMI (₹)</label>
+            <input type="number" id="cocEMI" value="350000" placeholder="4,00,000">
+          </div>
+          <button class="calc-btn" onclick="calculateCOC()">💵 Calculate Cash-on-Cash</button>
+          <div class="calc-result" id="cocResult" style="display:none">
+            <div class="calc-result-title">Cash-on-Cash Return</div>
+            <div class="calc-result-value" id="cocValue">0%</div>
+            <div class="calc-result-detail" id="cocInterpretation">-</div>
+            <div class="calc-result-grid">
+              <div>
+                <div class="calc-result-detail">Annual Cash Flow:</div>
+                <div class="calc-result-value" style="font-size:20px" id="cocCashflow">₹0</div>
+              </div>
+              <div>
+                <div class="calc-result-detail">Total Cash Invested:</div>
+                <div class="calc-result-value" style="font-size:20px" id="cocInvested">₹0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="max-width:1200px;margin:40px auto 0;padding:25px;background:rgba(212,175,55,0.03);border:1px solid rgba(212,175,55,0.2);border-radius:15px" class="reveal">
+        <h3 style="color:#d4af37;font-size:18px;font-weight:300;letter-spacing:2px;margin-bottom:15px">📊 How to Interpret These Metrics</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+          <div style="padding:15px;background:rgba(0,0,0,0.3);border-radius:10px">
+            <div style="font-size:14px;font-weight:600;color:#d4af37;margin-bottom:8px">IRR (Internal Rate of Return)</div>
+            <div style="font-size:12px;line-height:1.6;opacity:0.85">The discount rate that makes NPV = 0. <strong>Good:</strong> >15% for real estate. <strong>Excellent:</strong> >20%. Accounts for time value of money and all cash flows.</div>
+          </div>
+          <div style="padding:15px;background:rgba(0,0,0,0.3);border-radius:10px">
+            <div style="font-size:14px;font-weight:600;color:#d4af37;margin-bottom:8px">ROI (Return on Investment)</div>
+            <div style="font-size:12px;line-height:1.6;opacity:0.85">Simple profit percentage. <strong>Good:</strong> >50% over 5 years. <strong>Excellent:</strong> >100%. Doesn't account for timing of cash flows.</div>
+          </div>
+          <div style="padding:15px;background:rgba(0,0,0,0.3);border-radius:10px">
+            <div style="font-size:14px;font-weight:600;color:#d4af37;margin-bottom:8px">Cash-on-Cash Return</div>
+            <div style="font-size:12px;line-height:1.6;opacity:0.85">Annual pre-tax cash flow / total cash invested. <strong>Good:</strong> >8%. <strong>Excellent:</strong> >12%. Measures actual cash yield on your money.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- INVESTOR PERSONAS -->
+<div id="tab-personas" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Needer-Based Matching</div>
+      <h2 class="section-title">Investor Personas & Objectives</h2>
+      <p class="section-subtitle">Every investor has different needs. Match your profile to the right zone for optimal outcomes.</p>
+    </div>
+
+    <div class="persona-grid">
+      <div class="persona-card reveal">
+        <div class="persona-icon">👨‍⚕️</div>
+        <div class="persona-title">The Yield Hunter</div>
+        <div class="persona-profile">Doctors, CAs, Retired Govt Officials • Age 45-65 • Capital: ₹50L-2Cr</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">100ft/80ft road commercial booths in Vaishali, Mansarovar extensions</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>Steady 8-10% rental yield</li>
+          <li>Low maintenance, passive income</li>
+          <li>Capital preservation over appreciation</li>
+          <li>Tax-efficient cash flow</li>
+          <li>Liquid exit option if needed</li>
+        </ul>
+      </div>
+
+      <div class="persona-card reveal">
+        <div class="persona-icon">🏛️</div>
+        <div class="persona-title">The Legacy Builder</div>
+        <div class="persona-profile">Marwari/Business Families • Age 35-55 • Capital: ₹2Cr-10Cr</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">1-5 Acre agro-logistics land on 160ft roads (Phulera, Shahpura, Malpura)</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>300-600% appreciation over 5 years</li>
+          <li>NA conversion arbitrage</li>
+          <li>DMIC macro-corridor benefit</li>
+          <li>Generational wealth transfer</li>
+          <li>Inflation hedge + legacy asset</li>
+        </ul>
+      </div>
+
+      <div class="persona-card reveal">
+        <div class="persona-icon">💼</div>
+        <div class="persona-title">The Aspiring Middle Class</div>
+        <div class="persona-profile">IT Employees, Teachers, Bankers • Age 28-40 • Capital: ₹20L-50L</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">Pre-launch 160ft road group housing in Jagatpura, Malviya Nagar extensions</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>Lock in pre-launch pricing</li>
+          <li>End-use + investment dual benefit</li>
+          <li>Home loan tax benefits (Section 80C, 24)</li>
+          <li>Appreciation 50-100% in 5 years</li>
+          <li>Affordable EMI with rental offset</li>
+        </ul>
+      </div>
+
+      <div class="persona-card reveal">
+        <div class="persona-icon">🌍</div>
+        <div class="persona-title">The NRI Investor</div>
+        <div class="persona-profile">Non-Resident Indians • Age 35-60 • Capital: ₹1Cr-5Cr</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">300ft road premium villas on Tonk Road (Sanganer, Bassi) + C-Scheme luxury flats</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>Premium asset with global appeal</li>
+          <li>Professional property management</li>
+          <li>FEMA-compliant transaction</li>
+          <li>Rental yield 5-7% + appreciation 15-20%</li>
+          <li>Easy exit to another NRI or buyer</li>
+        </ul>
+      </div>
+
+      <div class="persona-card reveal">
+        <div class="persona-icon">🚀</div>
+        <div class="persona-title">The Speculative Aggressor</div>
+        <div class="persona-profile">Young Entrepreneurs, Risk-Takers • Age 25-40 • Capital: ₹10L-50L</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">40ft road plots in 60-150km macro corridor (Behror, Kishangarh, Bharatpur)</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>400%+ appreciation potential</li>
+          <li>Early entry before infrastructure</li>
+          <li>High risk, high reward</li>
+          <li>7+ year holding capacity</li>
+          <li>Exit to institutional buyers or developers</li>
+        </ul>
+      </div>
+
+      <div class="persona-card reveal">
+        <div class="persona-icon">🎓</div>
+        <div class="persona-title">The Education Investor</div>
+        <div class="persona-profile">Coaching Institute Owners, Educational Trusts • Age 40-60 • Capital: ₹1Cr-5Cr</div>
+        <div class="persona-match">
+          <div class="persona-match-title">Best Match Zone</div>
+          <div class="persona-match-value">100ft road student housing + coaching hubs on Sikar Road (Murlipura to Sikar)</div>
+        </div>
+        <ul class="persona-objectives">
+          <li>Recession-proof rental demand</li>
+          <li>Student population growth 15-20% annually</li>
+          <li>PG accommodation yield 9-12%</li>
+          <li>Long-term leases (11 months renewable)</li>
+          <li>Low vacancy rates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- COMPLETE DATA TABLE -->
+<div id="tab-data" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Complete Intelligence</div>
+      <h2 class="section-title">Master Data Table</h2>
+      <p class="section-subtitle">All zones, all road widths, all rates, all insights — in one comprehensive view.</p>
+    </div>
+
+    <div class="data-table-container reveal">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Road Width</th>
+            <th>Distance</th>
+            <th>Location</th>
+            <th>Property Type</th>
+            <th>Size Range</th>
+            <th>Current Rate</th>
+            <th>3-5 Yr Projection</th>
+            <th>Target Client</th>
+            <th>Earning Source</th>
+            <th>Critical Insight</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>300 ft</strong></td>
+            <td>0-10 km</td>
+            <td>Mansarovar Ext.</td>
+            <td>Commercial Booths</td>
+            <td>300-1200 sqft</td>
+            <td>₹12K-22K/sqft</td>
+            <td>₹18K-30K/sqft</td>
+            <td>Doctors, CA Firms</td>
+            <td>8-10% rental yield</td>
+            <td>High-yield commercial lease</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>250 ft</strong></td>
+            <td>10-25 km</td>
+            <td>Mahindra World City</td>
+            <td>Industrial Plots</td>
+            <td>150-500 sqyd</td>
+            <td>₹18K-28K/sqyd</td>
+            <td>₹30K-45K/sqyd</td>
+            <td>Logistics, IT</td>
+            <td>DMIC spill-over</td>
+            <td>Micro-warehousing +300%</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>160 ft</strong></td>
+            <td>25-60 km</td>
+            <td>Phulera / Renwal</td>
+            <td>Farmhouses</td>
+            <td>1000-5000 sqyd</td>
+            <td>₹6K-12K/sqyd</td>
+            <td>₹15K-25K/sqyd</td>
+            <td>Business Owners</td>
+            <td>Agro-tourism</td>
+            <td>Shaking silence play</td>
+          </tr>
+          <tr>
+            <td><strong>100 ft</strong></td>
+            <td>60-150 km</td>
+            <td>Ajmer / Pushkar</td>
+            <td>Tourism Resorts</td>
+            <td>200-1000 sqyd</td>
+            <td>₹10K-18K/sqyd</td>
+            <td>₹20K-35K/sqyd</td>
+            <td>Hospitality</td>
+            <td>Religious tourism</td>
+            <td>Institutional-grade development</td>
+          </tr>
+          <tr>
+            <td><strong>300 ft</strong></td>
+            <td>0-15 km</td>
+            <td>Sanganer / Bassi</td>
+            <td>Mid-Segment Flats</td>
+            <td>800-1800 sqft</td>
+            <td>₹4.5K-7.5K/sqft</td>
+            <td>₹7K-12K/sqft</td>
+            <td>Middle-class</td>
+            <td>Airport proximity</td>
+            <td>Premium residential demand</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>160 ft</strong></td>
+            <td>15-40 km</td>
+            <td>Malpura / Niwai</td>
+            <td>Agro-Logistics</td>
+            <td>1-5 Acres</td>
+            <td>₹15L-35L/Acre</td>
+            <td>₹30L-60L/Acre</td>
+            <td>Agri-Tech</td>
+            <td>Cold storage</td>
+            <td>NA conversion arbitrage</td>
+          </tr>
+          <tr>
+            <td><strong>250 ft</strong></td>
+            <td>0-20 km</td>
+            <td>Jagatpura</td>
+            <td>Premium Villas</td>
+            <td>150-400 sqyd</td>
+            <td>₹25K-45K/sqyd</td>
+            <td>₹40K-70K/sqyd</td>
+            <td>Govt Employees</td>
+            <td>Medical hub proximity</td>
+            <td>High end-user absorption</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>160 ft</strong></td>
+            <td>20-60 km</td>
+            <td>Dausa / Bandikui</td>
+            <td>Highway Commercial</td>
+            <td>500-2000 sqyd</td>
+            <td>₹8K-15K/sqyd</td>
+            <td>₹18K-30K/sqyd</td>
+            <td>EV Charging, Dhabas</td>
+            <td>Franchise leasing</td>
+            <td>Road upgrade to 200ft+</td>
+          </tr>
+          <tr>
+            <td><strong>100 ft</strong></td>
+            <td>60-150 km</td>
+            <td>Bharatpur / Bayana</td>
+            <td>Agro-Processing</td>
+            <td>100-300 sqyd</td>
+            <td>₹5K-9K/sqyd</td>
+            <td>₹12K-20K/sqyd</td>
+            <td>Local Traders</td>
+            <td>Industrial spill-over</td>
+            <td>Golden Quadrilateral zone</td>
+          </tr>
+          <tr>
+            <td><strong>160 ft</strong></td>
+            <td>0-20 km</td>
+            <td>Murlipura / Chomu</td>
+            <td>Student Housing</td>
+            <td>100-250 sqyd</td>
+            <td>₹15K-25K/sqyd</td>
+            <td>₹25K-40K/sqyd</td>
+            <td>EdTech, Coaching</td>
+            <td>PG accommodation</td>
+            <td>Education-driven, recession-proof</td>
+          </tr>
+          <tr>
+            <td><strong>100 ft</strong></td>
+            <td>20-80 km</td>
+            <td>Sikar / Lachhmangarh</td>
+            <td>University Campuses</td>
+            <td>150-300 sqyd</td>
+            <td>₹10K-18K/sqyd</td>
+            <td>₹20K-35K/sqyd</td>
+            <td>Educational Trusts</td>
+            <td>Campus development</td>
+            <td>Residential follows campuses</td>
+          </tr>
+          <tr>
+            <td><strong>80 ft</strong></td>
+            <td>80-150 km</td>
+            <td>Jhunjhunu / Nawalgarh</td>
+            <td>Heritage Resorts</td>
+            <td>200-500 sqyd</td>
+            <td>₹8K-15K/sqyd</td>
+            <td>₹18K-30K/sqyd</td>
+            <td>Boutique Hospitality</td>
+            <td>Heritage tourism</td>
+            <td>Shekhawati revival</td>
+          </tr>
+          <tr>
+            <td><strong>100 ft / 80 ft</strong></td>
+            <td>0-5 km</td>
+            <td>C-Scheme / Vaishali</td>
+            <td>Premium Resale</td>
+            <td>500-2000 sqft</td>
+            <td>₹12K-25K/sqft</td>
+            <td>₹18K-35K/sqft</td>
+            <td>HNIs, Corporate</td>
+            <td>7-9% rental yield</td>
+            <td>Saturated but liquid</td>
+          </tr>
+          <tr class="highlight">
+            <td><strong>60 ft / 40 ft</strong></td>
+            <td>5-15 km</td>
+            <td>Mansarovar Ext. Interiors</td>
+            <td>Affordable Housing</td>
+            <td>100-200 sqyd</td>
+            <td>₹12K-20K/sqyd</td>
+            <td>₹20K-35K/sqyd</td>
+            <td>Middle-class end-users</td>
+            <td>Builder floors</td>
+            <td>JDA land acquisition zone</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-brand">Serenity • Investment Intelligence</div>
+  <p class="footer-tagline">"From Ajmeri Gate to the 1000km horizon — every opportunity mapped, every risk quantified."</p>
+  <div class="footer-social">
+    <a href="https://wa.me/919876543210" class="social-btn" target="_blank">💬</a>
+    <a href="https://t.me/serenityadvisors" class="social-btn" target="_blank">✈️</a>
+    <a href="tel:+919876543210" class="social-btn">📞</a>
+  </div>
+  <p style="margin-top:12px;font-size:13px;color:#f4e5b0">📞 +91 98765 43210 | ✉️ advisors@serenity.legacy</p>
+  <p style="margin-top:8px;font-size:12px;opacity:0.7">📍 C-Scheme, Jaipur, Rajasthan 302001</p>
+  <p style="margin-top:20px;font-size:11px;letter-spacing:2px;opacity:0.4;text-transform:uppercase">© 2026 Serenity Investment Intelligence • Direction-Driven • Data-Backed • Legacy-Focused</p>
+</footer>
+
+<script>
+// ============ TOAST ============
+function showToast(title, message, type='info', duration=4000){
+  const container = document.getElementById('toastContainer');
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  const icons = {success:'✅', info:'ℹ️'};
+  toast.innerHTML = `<div class="toast-icon">${icons[type] || 'ℹ️'}</div><div class="toast-content"><div class="toast-title">${title}</div><div class="toast-message">${message}</div></div><button class="toast-close" onclick="this.parentElement.remove()">×</button>`;
+  container.appendChild(toast);
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    toast.style.transform = 'translateX(400px)';
+    toast.style.transition = 'all 0.4s';
+    setTimeout(() => toast.remove(), 400);
+  }, duration);
+}
+
+// ============ TAB NAVIGATION ============
+document.querySelectorAll('.nav-tab').forEach(tab => {
+  tab.addEventListener('click', function(){
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    this.classList.add('active');
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+    window.scrollTo({top: 200, behavior: 'smooth'});
+  });
+});
+
+// ============ FORMAT CURRENCY ============
+function formatCurrency(num){
+  if(num >= 10000000) return '₹' + (num/10000000).toFixed(2) + ' Cr';
+  if(num >= 100000) return '₹' + (num/100000).toFixed(2) + ' Lakh';
+  if(num >= 1000) return '₹' + (num/1000).toFixed(1) + 'K';
+  return '₹' + Math.round(num);
+}
+
+// ============ IRR CALCULATOR ============
+function calculateIRR(){
+  const initial = parseFloat(document.getElementById('irrInitial').value);
+  const cashflowsStr = document.getElementById('irrCashflows').value;
+  const years = parseInt(document.getElementById('irrYears').value);
+  
+  const cashflows = cashflowsStr.split(',').map(cf => parseFloat(cf.trim())).filter(cf => !isNaN(cf));
+  
+  if(cashflows.length === 0){
+    showToast('⚠️ Error', 'Please enter valid cash flows', 'info');
+    return;
+  }
+  
+  // Newton-Raphson method to find IRR
+  let irr = 0.1; // Initial guess
+  const maxIterations = 100;
+  const tolerance = 0.0001;
+  
+  for(let i = 0; i < maxIterations; i++){
+    let npv = -initial;
+    let dnpv = 0;
+    
+    for(let j = 0; j < cashflows.length; j++){
+      const year = j + 1;
+      npv += cashflows[j] / Math.pow(1 + irr, year);
+      dnpv -= year * cashflows[j] / Math.pow(1 + irr, year + 1);
+    }
+    
+    const newIRR = irr - npv / dnpv;
+    
+    if(Math.abs(newIRR - irr) < tolerance){
+      irr = newIRR;
+      break;
+    }
+    
+    irr = newIRR;
+  }
+  
+  const irrPercent = (irr * 100).toFixed(2);
+  const totalInflow = cashflows.reduce((sum, cf) => sum + cf, 0);
+  const netProfit = totalInflow - initial;
+  
+  document.getElementById('irrValue').textContent = irrPercent + '%';
+  document.getElementById('irrInflow').textContent = formatCurrency(totalInflow);
+  document.getElementById('irrProfit').textContent = formatCurrency(netProfit);
+  
+  let interpretation = '';
+  if(irr > 0.20) interpretation = '🏆 Excellent IRR (>20%). Strong investment opportunity.';
+  else if(irr > 0.15) interpretation = '✅ Good IRR (15-20%). Solid real estate investment.';
+  else if(irr > 0.10) interpretation = '⚠️ Moderate IRR (10-15%). Acceptable but not exceptional.';
+  else interpretation = '❌ Low IRR (<10%). Consider alternative investments.';
+  
+  document.getElementById('irrInterpretation').textContent = interpretation;
+  document.getElementById('irrResult').style.display = 'block';
+  
+  showToast('📈 IRR Calculated', `Internal Rate of Return: ${irrPercent}%`, 'success');
+}
+
+// ============ ROI CALCULATOR ============
+function calculateROI(){
+  const purchase = parseFloat(document.getElementById('roiPurchase').value);
+  const sale = parseFloat(document.getElementById('roiSale').value);
+  const costs = parseFloat(document.getElementById('roiCosts').value);
+  const years = parseFloat(document.getElementById('roiYears').value);
+  
+  const totalInvestment = purchase + costs;
+  const netProfit = sale - totalInvestment;
+  const roi = (netProfit / totalInvestment) * 100;
+  const annualizedROI = (Math.pow(1 + roi/100, 1/years) - 1) * 100;
+  
+  document.getElementById('roiValue').textContent = roi.toFixed(2) + '%';
+  document.getElementById('roiTotalInvest').textContent = formatCurrency(totalInvestment);
+  document.getElementById('roiAnnual').textContent = annualizedROI.toFixed(2) + '%';
+  
+  let interpretation = '';
+  if(roi > 100) interpretation = '🏆 Exceptional ROI (>100%). Outstanding investment.';
+  else if(roi > 50) interpretation = '✅ Good ROI (50-100%). Solid returns.';
+  else if(roi > 25) interpretation = '⚠️ Moderate ROI (25-50%). Acceptable.';
+  else interpretation = '❌ Low ROI (<25%). Below market average.';
+  
+  document.getElementById('roiInterpretation').textContent = interpretation;
+  document.getElementById('roiResult').style.display = 'block';
+  
+  showToast('💰 ROI Calculated', `Return on Investment: ${roi.toFixed(2)}%`, 'success');
+}
+
+// ============ CASH-ON-CASH CALCULATOR ============
+function calculateCOC(){
+  const price = parseFloat(document.getElementById('cocPrice').value);
+  const down = parseFloat(document.getElementById('cocDown').value);
+  const rental = parseFloat(document.getElementById('cocRental').value);
+  const expenses = parseFloat(document.getElementById('cocExpenses').value);
+  const emi = parseFloat(document.getElementById('cocEMI').value);
+  
+  const annualCashflow = rental - expenses - emi;
+  const totalCashInvested = down; // Down payment + closing costs (simplified)
+  const cocReturn = (annualCashflow / totalCashInvested) * 100;
+  
+  document.getElementById('cocValue').textContent = cocReturn.toFixed(2) + '%';
+  document.getElementById('cocCashflow').textContent = formatCurrency(annualCashflow) + '/year';
+  document.getElementById('cocInvested').textContent = formatCurrency(totalCashInvested);
+  
+  let interpretation = '';
+  if(cocReturn > 12) interpretation = '🏆 Excellent Cash-on-Cash (>12%). Strong cash flow investment.';
+  else if(cocReturn > 8) interpretation = '✅ Good Cash-on-Cash (8-12%). Solid rental property.';
+  else if(cocReturn > 5) interpretation = '⚠️ Moderate Cash-on-Cash (5-8%). Acceptable but could be better.';
+  else if(cocReturn > 0) interpretation = '❌ Low Cash-on-Cash (<5%). Consider rent increase or expense reduction.';
+  else interpretation = '🚨 Negative Cash Flow. Property is costing you money annually.';
+  
+  document.getElementById('cocInterpretation').textContent = interpretation;
+  document.getElementById('cocResult').style.display = 'block';
+  
+  showToast('💵 Cash-on-Cash Calculated', `Return: ${cocReturn.toFixed(2)}%`, 'success');
+}
+
+// ============ SCROLL REVEAL ============
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, {threshold: 0.1});
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ============ INIT ============
+window.addEventListener('load', () => {
+  console.log('🧭 Serenity Investment Intelligence Loaded');
+  console.log('📊 IRR, ROI, Cash-on-Cash calculators ready');
+  console.log('🕳️ Silence zones mapped');
+  console.log('⚖️ Do\'s and Don\'ts loaded');
+  
+  setTimeout(() => {
+    showToast('🧭 Welcome', 'Direction-Driven Investment Intelligence ready. Calculate before you commit.', 'info', 5000);
+  }, 1000);
+});
+</script>
+
+</body>
+</html>
